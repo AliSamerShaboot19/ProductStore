@@ -9,7 +9,7 @@
 ---
 
 ## 🌐 Live Demo
-[click here](https://product-store-2fpatrqsj-alis-projects-fc02f896.vercel.app)
+[click here](https://product-store-o8jt.vercel.app)
 
 
 ## 🚀 Project Overview
